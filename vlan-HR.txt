@@ -1,0 +1,2 @@
+Create a vlan for HR
+teh subnet for HR is 192.168.15.0/24
